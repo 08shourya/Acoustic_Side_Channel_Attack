@@ -1,0 +1,4 @@
+source_file,collection,label,output_file,sample_rate_hz,duration_s,array_shape,dtype,mean_before,peak_before,rms_before,rms_after,quality_status
+6.wav,MBPWavs,keystroke,/content/audio/MBPWavs_6_norm.wav,44100,24.691201814058957,"(1088882, 2)",float32,-0.00010229721,0.9224505,0.049867753,1.0,pass
+7.wav,MBPWavs,keystroke,/content/audio/MBPWavs_7_norm.wav,44100,24.82950113378685,"(1094981, 2)",float32,-3.2058022e-05,0.6282488,0.036507443,1.0,pass
+8.wav,MBPWavs,keystroke,/content/audio/MBPWavs_8_norm.wav,44100,23.83437641723356,"(1051096, 2)",float32,-6.10118e-07,0.8231875,0.04744861,0.9999999,pass
