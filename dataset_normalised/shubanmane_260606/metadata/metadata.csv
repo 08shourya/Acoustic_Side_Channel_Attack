@@ -1,0 +1,3 @@
+source_file,collection,label,output_file,sample_rate_hz,duration_s,array_shape,dtype,mean_before,peak_before,rms_before,rms_after,peak_after,quality_status
+w.wav,Zoom,keystroke,/content/audio/Zoom_w_norm.wav,32000,24.128,"(772096, 1)",float32,-8.600776482126093e-07,0.028778076171875,0.0014407613795863398,1.0000000011953603,19.974214553833008,pass
+x.wav,Zoom,keystroke,/content/audio/Zoom_x_norm.wav,32000,24.704,"(790528, 1)",float32,-7.581834324810188e-07,0.0377197265625,0.0019686252332762675,1.0000000036130852,19.16044044494629,pass
