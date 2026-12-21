@@ -7,18 +7,18 @@ This project contains two audio recordings that have been normalized using Pytho
 - `audio/` – Contains normalized audio recordings.
 - `metadata/` – Contains metadata for the recordings.
 - `README.md` – Project documentation.
-- `Arnav_Arora_zp_audio.ipynb` – Google Colab notebook containing the implementation.
+- `shubanmane_zp_audio.ipynb` – Google Colab notebook containing the implementation.
 
 ## Audio Files
-- `Zoom_i_norm.wav`
-- `Zoom_j_norm.wav`
+- `Zoom_w_norm.wav`
+- `Zoom_x_norm.wav`
 
 ## Normalization Results
 
 | Recording | Original RMS | Normalized RMS |
 |---|---:|---:|
-| Zoom_i | 0.001552 | Approximately 1.0 |
-| Zoom_j | 0.001065 | Approximately 1.0 |
+| Zoom_w | 0.001441 | Approximately 1.0 |
+| Zoom_x | 0.001969 | Approximately 1.0 |
 
 ## Metadata
 The `metadata.csv` file contains information about the two audio recordings.
@@ -30,4 +30,4 @@ The `metadata.csv` file contains information about the two audio recordings.
 - Audio processing libraries
 
 ## Author
-Arnav AroraS
+Shuban Mane
