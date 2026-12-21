@@ -1,0 +1,3 @@
+source_file,collection,label,output_file,sample_rate_hz,duration_s,array_shape,dtype,mean_before,peak_before,rms_before,rms_after,quality_status
+MBPWavs/G.wav,MBPWavs,g,audio/MBPWavs_G_norm.wav,44100,21.774354,"(960249, 2)",float64,-0.0001126690702969995,0.8056203126907349,0.060008361297271225,0.9999999999107081,ok
+MBPWavs/H.wav,MBPWavs,h,audio/MBPWavs_H_norm.wav,44100,22.073197,"(973428, 2)",float64,-3.921360235463491e-05,0.8341236114501953,0.0500752603724166,1.0000000000272136,ok
