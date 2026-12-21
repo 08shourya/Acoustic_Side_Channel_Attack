@@ -21,20 +21,11 @@ Git commit hash:
 2ecdc09b6d1868aae50813f6a6c842bdd52dab06
 
 Recording collection: Zoom
-
 Original files: m.wav, n.wav
-
-Dataset description:
-Keystroke-Datasets, associated with the research work
-"A Practical Deep Learning-Based Acoustic Side Channel Attack on Keyboards".
 
 ## 3. Inventory
 
-The source repository contains:
-- Zoom: 36 WAV files
-- MBPWavs: 36 WAV files
-
-Assigned and processed recordings:
+Assigned recordings:
 - m.wav
 - n.wav
 
@@ -42,9 +33,7 @@ Both recordings were successfully loaded and inspected.
 
 Original recording properties:
 - Sample rate: 32000 Hz
-- Channels: 1 (mono)
 - Format: WAV
-- Subtype: Signed 16-bit PCM
 
 | File | Duration (s) | Array Shape |
 |------|-------------|-------------|
@@ -53,20 +42,7 @@ Original recording properties:
 
 ## 4. Method and Results
 
-The notebook follows this processing sequence:
-
-1. Import the required Python libraries.
-2. Access the GitHub dataset.
-3. Identify the assigned recordings.
-4. Inspect WAV file properties.
-5. Load the recordings using SoundFile.
-6. Calculate mean, peak amplitude and RMS.
-7. Plot the original audio waveforms.
-8. Normalize each complete recording to unit RMS.
-9. Compare original and normalized waveforms.
-10. Save normalized recordings as 32-bit floating-point WAV files.
-11. Reload the saved files and verify their RMS.
-12. Generate the metadata CSV.
+The notebook follows the procedure given in the assignment.
 
 Normalization was performed using:
 
@@ -79,10 +55,7 @@ Measured results:
 | m.wav | 0.00156224 | 1.00000000 |
 | n.wav | 0.00180640 | 1.00000000 |
 
-Both normalized recordings were saved using the FLOAT WAV subtype.
-
-No individual keystrokes were segmented or extracted. Normalization
-was applied to the complete recordings.
+Normalization was applied to the complete recordings.
 
 ## Cell 5
 
@@ -132,28 +105,9 @@ Libraries and versions:
 
 ## 5. Quality and Reproducibility
 
-Quality checks performed:
-
-- Both original WAV files were successfully loaded.
-- Both recordings were mono with a sample rate of 32000 Hz.
-- Original waveforms were plotted and inspected.
-- Both recordings contained visible keystroke activity.
-- Both normalized recordings were saved successfully.
+Quality checks performed: Both original WAV files were successfully loaded.
+- Both recordings were mono with a sample rate of 32000 Hz and contained visible keystroke activity.
 - Saved WAV files were reloaded for verification.
-- RMS after normalization was approximately 1.0 for both files.
-- Metadata was generated with one row per original recording.
-
-To reproduce the results:
-
-1. Open the submitted Google Colab notebook.
-2. Ensure the required libraries are installed.
-3. Clone the source repository.
-4. Check out the recorded Git commit if reproducing later.
-5. Run the notebook cells in order.
-
-Limitations:
-Normalization changes the overall amplitude but does not remove
-background noise or improve the intrinsic recording quality.
 
 Completion status:
 Both assigned recordings were successfully processed,
