@@ -1,0 +1,4 @@
+source_file,collection,label,output_file,sample_rate_hz,duration_s,array_shape,dtype,mean_before,peak_before,rms_before,rms_after,quality_status
+0.wav,Zoom,0,0_normalized.wav,32000,24.832,"(794624,)",float64,-4.1696367804537116e-07,0.02166748046875,0.0013411748535565998,1.0000000000462046,passed
+1.wav,Zoom,1,1_normalized.wav,32000,22.912,"(733184,)",float64,-2.687037324106227e-06,0.111297607421875,0.0021311127342003742,0.9999999993944497,passed
+2.wav,Zoom,2,2_normalized.wav,32000,23.328,"(746496,)",float64,-7.688099791810673e-07,0.06134033203125,0.0020873334903060738,0.9999999995166987,passed
