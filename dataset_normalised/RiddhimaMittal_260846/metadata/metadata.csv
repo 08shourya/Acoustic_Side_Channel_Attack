@@ -1,0 +1,3 @@
+source_file,collection,label,output_file,sample_rate_hz,duration_s,array_shape,dtype,mean_before,peak_before,rms_before,rms_after,quality_status
+m.wav,Zoom,m,audio/Zoom_m_norm.wav,32000,24.128,"(772096,)",float64,-8.284571316261191e-08,0.02978515625,0.0015622423155772591,0.9999999995334391,pass
+n.wav,Zoom,n,audio/Zoom_n_norm.wav,32000,22.464,"(718848,)",float64,-1.1886117125508453e-06,0.0379638671875,0.0018063959142237934,1.0000000000812612,pass
